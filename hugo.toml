@@ -1,0 +1,68 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My Portfolio'
+theme = "nomad-tech"
+
+[pagination]
+    pagerSize = 6
+
+[taxonomies]
+    category = "categories"
+    tag = "tags"
+
+[languages]
+    [languages.en]
+        languageCode = "en-US"
+        weight = 1
+[params]
+    author = "Junmarc P. Manos"
+    subtitle = "3rd Year BSCS Student"
+    description = " "
+    logo = "JM"
+    homepage = "https://github.com/skaarfundgandr"
+    favicon = "favicon.svg"
+
+    [[params.portfolio]]
+        title = "CONV_ASL"
+        type = "Deep Learning Model"
+        project_url = "https://github.com/skaarfundgandr/CONV_ASL"
+        description = "Sign language recognition using Convolutional Neural Networks and Computer Vision"
+        tags = ["Python", "PyTorch", "Deep Learning", "Machine Learning"]
+
+    [[params.portfolio]]
+        title = "NVIDIA Deep Learning Certificate"
+        type = "Certificate"
+        description = "Demonstrated proficiency in nvidia's deep learning course"
+        project_url = "https://learn.nvidia.com/certificates?id=M4dOTu7nSHm2335pHbQq8A#"
+        tags = ["Python", "PyTorch", "Deep Learning", "Machine Learning"]
+    [[params.portfolio]]
+        title = "STELLARON"
+        type = "Ebook Reader Application"
+        description = "A modern ebook reader built with Tauri, React, and Tailwind."
+        project_url = "https://github.com/skaarfundgandr/Stellaron"
+        tags = ["Rust", "Tauri", "React", "TailwindCSS"]
+    [[params.portfolio]]
+        title = "ARROW Server"
+        type = "Backend Server"
+        description = "A RESTful API server built with Rust and the Axum framework."
+        project_url = "https://github.com/skaarfundgandr/arrow_server"
+        tags = ["Rust", "Axum", "REST API", "Backend"]
+
+    [[params.social]]
+        name = "LinkedIn"
+        class = "social-grid"
+        icon = "🔗"
+        url = "https://www.linkedin.com/in/junmarc-manos-118578398"
+        button_text = "Connect on LinkedIn"
+    [[params.social]]
+        name = "Github"
+        class = "social-grid"
+        icon = "🐙"
+        url = "https://github.com/skaarfundgandr/"
+        button_text = "Follow my Github"
+
+    [[params.contact]]
+        icon = "📧"
+        name = "email"
+        value = "junmarc.manos123@gmail.com"
+        
