@@ -14,6 +14,11 @@ theme = "nomad-tech"
     [languages.en]
         languageCode = "en-US"
         weight = 1
+
+[caches]
+    [caches.images]
+        dir = ':cacheDir/images'
+
 [params]
     author = "Junmarc P. Manos"
     subtitle = "3rd Year BSCS Student"
