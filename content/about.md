@@ -6,10 +6,10 @@ title = 'About Me'
 Hi! I'm Junmarc P. Manos a 3rd year computer science student at University of Cebu.
 
 ## Tech Stack
-**Languages**: C/C++, C#, Rust, Java, Python, Kotlin
+**Languages**: C/C++, C#, Rust, Java, Python, Kotlin, TypeScript, JavaScript, HTML, CSS, SQL
 
 **Databases:** MySQL, Microsoft SQL Server, SQLite, MariaDB
 
-**Frameworks**: PyTorch, Robyn, Axum, CUDA, Hugo
+**Frameworks**: PyTorch, Robyn, Axum, CUDA, Hugo, Svelte
 
 **Development Tools:** Docker, Kubernetes, Azure, Git, GitHub
