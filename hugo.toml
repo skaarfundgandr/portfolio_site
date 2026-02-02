@@ -41,6 +41,12 @@ theme = "nomad-tech"
         project_url = "https://learn.nvidia.com/certificates?id=M4dOTu7nSHm2335pHbQq8A#"
         tags = ["Python", "PyTorch", "Deep Learning", "Machine Learning"]
     [[params.portfolio]]
+        title = "NVIDIA CUDA Certificate"
+        type = "Certificate"
+        description = "Demonstrated proficiency in nvidia's cuda programming course"
+        project_url = "https://learn.nvidia.com/certificates?id=7Sb1MEqaRWqsHmM6Dwpozg"
+        tags = ["C++", "CUDA", "Heterogeneous Computing", "Parallel Programming"]
+    [[params.portfolio]]
         title = "STELLARON"
         type = "Ebook Reader Application"
         description = "A modern ebook reader built with Tauri, React, and Tailwind."
