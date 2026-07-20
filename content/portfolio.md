@@ -1,7 +1,7 @@
 +++
-date = '2025-09-17T07:27:39+08:00'
+date = '2026-07-20T00:00:00+08:00'
 title = 'Portfolio'
-description = 'Showcasing my projects and achievements'
+description = 'Projects, hackathon wins, and open-source work'
 +++
 
-Collection of projects and achievements
+A selection of projects spanning AI agents, systems programming, cloud infrastructure, and embedded systems.
